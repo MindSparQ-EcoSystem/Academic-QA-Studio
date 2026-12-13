@@ -1,0 +1,87 @@
+{
+  "entities": {
+    "UserWorkspace": {
+      "title": "User Workspace Preferences",
+      "description": "Private owner-only workspace settings synced across sessions.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["en", "ne"]
+        },
+        "spssVersion": {
+          "type": "string",
+          "enum": ["29", "28", "27", "26", "25"]
+        },
+        "guidelineProfile": {
+          "type": "string",
+          "enum": ["lincoln_apa7", "pure_apa7", "custom"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ownerId", "displayName", "preferredLanguage", "spssVersion", "guidelineProfile", "createdAt", "updatedAt"]
+    },
+    "ResearchNote": {
+      "title": "Research Note",
+      "description": "Private researcher notes, supervisor feedback items, and checklist reminders linked to a thesis audit.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "content": {
+          "type": "string",
+          "maxLength": 5000
+        },
+        "category": {
+          "type": "string",
+          "enum": ["supervisor", "apa7", "spss", "citation", "general"]
+        },
+        "pinned": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ownerId", "title", "content", "category", "pinned", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/userWorkspaces/{userId}": {
+      "schema": { "$ref": "#/entities/UserWorkspace" },
+      "description": "Owner-isolated workspace preferences and academic profile settings."
+    },
+    "/researchNotes/{noteId}": {
+      "schema": { "$ref": "#/entities/ResearchNote" },
+      "description": "Owner-isolated thesis review notes and supervisor reminders."
+    }
+  }
+}

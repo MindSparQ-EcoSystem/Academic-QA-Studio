@@ -1,0 +1,153 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidUserWorkspace(data) {
+      return data.keys().hasAll([
+        'ownerId',
+        'displayName',
+        'preferredLanguage',
+        'spssVersion',
+        'guidelineProfile',
+        'createdAt',
+        'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId',
+        'displayName',
+        'preferredLanguage',
+        'spssVersion',
+        'guidelineProfile',
+        'createdAt',
+        'updatedAt'
+      ])
+      && data.ownerId is string
+      && data.ownerId.size() >= 1
+      && data.ownerId.size() <= 128
+      && data.ownerId.matches('^[a-zA-Z0-9_\\-]+$')
+      && data.ownerId == request.auth.uid
+      && data.displayName is string
+      && data.displayName.size() <= 120
+      && data.preferredLanguage in ['en', 'ne']
+      && data.spssVersion in ['29', '28', '27', '26', '25']
+      && data.guidelineProfile in ['lincoln_apa7', 'pure_apa7', 'custom']
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidResearchNote(data) {
+      return data.keys().hasAll([
+        'ownerId',
+        'title',
+        'content',
+        'category',
+        'pinned',
+        'createdAt',
+        'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId',
+        'title',
+        'content',
+        'category',
+        'pinned',
+        'createdAt',
+        'updatedAt'
+      ])
+      && data.ownerId is string
+      && data.ownerId.size() >= 1
+      && data.ownerId.size() <= 128
+      && data.ownerId.matches('^[a-zA-Z0-9_\\-]+$')
+      && data.ownerId == request.auth.uid
+      && data.title is string
+      && data.title.size() >= 1
+      && data.title.size() <= 200
+      && data.content is string
+      && data.content.size() <= 5000
+      && data.category in ['supervisor', 'apa7', 'spss', 'citation', 'general']
+      && data.pinned is bool
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    match /userWorkspaces/{userId} {
+      allow get: if isVerified() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if false;
+      allow create: if isVerified()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserWorkspace(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerified()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserWorkspace(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName',
+          'preferredLanguage',
+          'spssVersion',
+          'guidelineProfile',
+          'updatedAt'
+        ]);
+      allow delete: if isVerified() && isValidId(userId) && request.auth.uid == userId;
+    }
+
+    match /researchNotes/{noteId} {
+      allow get: if isVerified()
+        && isValidId(noteId)
+        && existing().ownerId == request.auth.uid;
+      allow list: if isVerified()
+        && resource.data.ownerId == request.auth.uid;
+      allow create: if isVerified()
+        && isValidId(noteId)
+        && isValidResearchNote(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerified()
+        && isValidId(noteId)
+        && existing().ownerId == request.auth.uid
+        && isValidResearchNote(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title',
+          'content',
+          'category',
+          'pinned',
+          'updatedAt'
+        ]);
+      allow delete: if isVerified()
+        && isValidId(noteId)
+        && existing().ownerId == request.auth.uid;
+    }
+  }
+}

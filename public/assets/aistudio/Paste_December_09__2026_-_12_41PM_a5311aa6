@@ -1,0 +1,2335 @@
+हो, यस्तो एप्लिकेसन बनाउन पूर्ण रूपमा सम्भव छ। अझ महत्त्वपूर्ण कुरा, यसलाई सामान्य Grammar Checker वा Plagiarism Checker मात्र नबनाएर AI-Powered Thesis, Dissertation & Research Document Validation System का रूपमा विकास गर्न सकिन्छ।
+
+तपाईंले खोज्नुभएको प्रणालीले एउटा Thesis वा Research Report अपलोड गरेपछि त्यसको प्रत्येक पेज, प्रत्येक Section, प्रत्येक Heading, Table, Figure, Citation, Reference, Formatting र Academic Content समेत परीक्षण गर्नुपर्छ।
+
+तर तपाईंले भन्नुभएको एउटा कुरा यो प्रणालीको सबैभन्दा महत्त्वपूर्ण विशेषता हुनुपर्छ:
+
+AI ले गल्ती पत्ता लगाउने र समाधान दिने, तर प्रयोगकर्ताको अनुमति नलिई मूल Document मा कुनै परिवर्तन नगर्ने।
+
+प्रयोगकर्ताले सुझाव हेर्न, स्वीकार गर्न, अस्वीकार गर्न, आफैँ सुधार गर्न वा एकैपटक सबै स्वीकृत सुधार लागू गर्न सक्ने हुनुपर्छ।
+
+मेरो सुझावमा यसलाई एउटा छुट्टै Professional Academic Document Quality Assurance Platform का रूपमा डिजाइन गर्नुपर्छ।
+
+
+
+
+
+यस्तो एप्लिकेसन अहिले उपलब्ध छ कि छैन?
+
+यसका केही सुविधाहरू विभिन्न एप्लिकेसनमा उपलब्ध छन्। तर तपाईंले खोज्नुभएको सम्पूर्ण कार्यप्रवाह एउटै प्रणालीमा एकीकृत गर्नु हाम्रो विकासको लक्ष्य हुन सक्छ।
+
+
+
+
+
+Microsoft Word
+
+Document editing, Styles, Track Changes, formatting, page layout र Accessibility Checker। तर सम्पूर्ण Thesis को academic validation गर्ने पूर्ण प्रणाली होइन। 
+
+Microsoft Support
+
+Official website
+
+
+
+
+
+Grammarly
+
+Grammar, spelling, sentence clarity, writing tone र लेखन सुधार।
+
+Official website
+
+
+
+
+
+Paperpal
+
+Academic writing, language improvement र research-paper editing।
+
+Official website
+
+
+
+
+
+Turnitin
+
+उपलब्ध डाटाबेससँग मिल्दोजुल्दो पाठ पहिचान गर्ने Similarity Report। यसले आफैँ Plagiarism भएको अन्तिम निर्णय गर्दैन। 
+
+Turnitin+1
+
+Official website
+
+
+
+
+
+Trinka AI
+
+Academic र technical writing, grammar तथा language consistency।
+
+Official website
+
+मेरो निष्कर्ष: यी सबैबाट उपयोगी सुविधाहरू लिन सकिन्छ। तर हाम्रो लक्ष्य एउटा मात्र Grammar Checker बनाउनु होइन। Word-जस्तो Document Editor, Turnitin-जस्तो Similarity Analysis, APA-जस्तो Formatting Validation र AI-जस्तो Research Quality Review एउटै Workflow मा जोड्नु हो।
+
+
+
+
+
+हामीले बनाउने एप्लिकेसनको मुख्य अवधारणा
+
+Proposed product
+
+Academic QA Studio
+
+AI Thesis, Dissertation & Research Validation Platform
+
+academicid.io
+
+Document Audit
+
+प्रत्येक पेजमा गल्ती खोज्ने।
+
+Academic Validation
+
+Thesis को शैक्षिक गुणस्तर जाँच्ने।
+
+Formatting Audit
+
+APA, University र अन्य नियम जाँच्ने।
+
+Controlled Editing
+
+स्वीकृत सुझाव मात्र लागू गर्ने।
+
+यसमा तीनवटा फरक काम छुट्याउनुपर्छ:
+
+
+
+
+
+Detection: कहाँ गल्ती छ भनेर पत्ता लगाउने।
+
+
+
+Recommendation: किन गल्ती भयो, कुन नियम उल्लङ्घन भयो र कसरी सुधार गर्ने भनेर बताउने।
+
+
+
+Implementation: प्रयोगकर्ताको स्वीकृतिपछि मात्र Document मा सुधार लागू गर्ने।
+
+यी तीनवटा प्रक्रिया अलग-अलग हुनुपर्छ।
+
+
+
+
+
+प्रत्येक Sector मा के–के Validation गर्ने?
+
+यो सबैभन्दा महत्त्वपूर्ण भाग हो। म यसलाई १६ वटा Validation Modules मा विभाजन गर्ने सिफारिस गर्छु।
+
+A. Document Structure Validation
+
+Must have
+
+सम्पूर्ण Thesis को संरचना जाँच्ने।
+
+परीक्षण क्षेत्र	के जाँच्ने?
+
+Title Page	आवश्यक विवरण छन् कि छैनन्
+
+Declaration	Declaration आवश्यक छ कि छैन
+
+Recommendation	University को ढाँचा मिलेको छ कि छैन
+
+Approval Page	Approval format
+
+Acknowledgement	आवश्यक संरचना
+
+Abstract	शब्द सीमा र आवश्यक विषय
+
+Table of Contents	सबै Heading र Page Number
+
+List of Tables	सबै Table समावेश छन् कि छैनन्
+
+List of Figures	सबै Figure समावेश छन् कि छैनन्
+
+Chapter Structure	अध्यायहरूको क्रम
+
+References	अन्तिम Reference Section
+
+Appendices	आवश्यक Appendix छन् कि छैनन्
+
+उदाहरण:
+
+यदि Chapter 3 मा Methodology छ तर Table of Contents मा Chapter 3 देखिएको छैन भने:
+
+
+
+
+
+Location: Table of Contents
+
+
+
+Error: Chapter 3 Missing
+
+
+
+Severity: Major
+
+
+
+Reason: Document Structure Inconsistency
+
+
+
+Solution: Automatically regenerate Table of Contents
+
+तर University ले Chapter को क्रम फरक मागेको हुन सक्छ। त्यसैले University को आफ्नै Guideline प्राथमिक हुनुपर्छ।
+
+B. APA 7th Edition Validation
+
+Must have
+
+यो छुट्टै शक्तिशाली Module हुनुपर्छ।
+
+8
+
+क्षेत्र	जाँच गर्नुपर्ने नियम
+
+Margins	सामान्यतया चारैतिर 1 inch
+
+Font	स्वीकृत Font र Size
+
+Line Spacing	सामान्यतया Double Spacing
+
+Paragraph	First-line indentation 0.5 inch
+
+Alignment	सामान्यतया Left aligned
+
+Page Number	Header मा सही Page Number
+
+Headings	Level 1–5 अनुसार
+
+Citation	Author–Date format
+
+Reference	APA 7 Reference Structure
+
+DOI	उपलब्ध हुँदा सही DOI Link
+
+URL	आवश्यक URL संरचना
+
+Tables	Number, Title र Notes
+
+Figures	Number, Title र Notes
+
+Appendix	सही Label र Reference
+
+APA को आधिकारिक Student Paper Setup Guide ले 1-inch margins, Double Spacing, First-line Indentation र Page Numbering जस्ता आधारभूत नियम स्पष्ट गरेको छ। 
+
+https://apastyle.apa.org+2
+
+विशेष कुरा: APA 7 सबै Thesis को अनिवार्य नियम होइन। कतिपय University ले APA मा आफ्नै परिवर्तन गरेको हुन्छ। त्यसैले तीनवटा विकल्प हुनुपर्छ:
+
+
+
+
+
+Pure APA 7
+
+
+
+University-specific APA 7
+
+
+
+Custom Institutional Format
+
+C. Academic Writing Validation
+
+यसले Thesis को लेखन गुणस्तर जाँच्नेछ।
+
+
+
+
+
+Grammar Mistakes
+
+
+
+Spelling Mistakes
+
+
+
+Punctuation Errors
+
+
+
+Sentence Fragment
+
+
+
+Run-on Sentences
+
+
+
+Repeated Words
+
+
+
+Unclear Sentences
+
+
+
+Informal Language
+
+
+
+Academic Tone
+
+
+
+Inconsistent Terminology
+
+
+
+Unsupported Claims
+
+
+
+Paragraph Repetition
+
+
+
+Logical Flow
+
+
+
+Poor Transitions
+
+
+
+Unnecessary Wordiness
+
+उदाहरण:
+
+Original:
+
+"The result is very good and many people are thinking that it is useful."
+
+AI Suggestion:
+
+"The findings indicate that the proposed approach may provide practical benefits to the participants."
+
+यहाँ AI ले सुधार प्रस्ताव गर्छ। तर Original Sentence प्रयोगकर्ताको स्वीकृति नआएसम्म परिवर्तन हुँदैन।
+
+D. Research Problem & Objectives Validation
+
+यसले Research को आधारभूत तर्क जाँच्नेछ।
+
+परीक्षण	Validation
+
+Research Background	विषयको पर्याप्त पृष्ठभूमि छ?
+
+Research Gap	वास्तविक Research Gap पहिचान गरिएको छ?
+
+Problem Statement	समस्या स्पष्ट छ?
+
+Research Objectives	मापन गर्न सकिने छन्?
+
+Research Questions	Objectives सँग मेल खान्छन्?
+
+Hypothesis	आवश्यक भएमा सही संरचना छ?
+
+Scope	Research को सीमा स्पष्ट छ?
+
+Significance	अध्ययनको महत्त्व स्पष्ट छ?
+
+सबैभन्दा महत्त्वपूर्ण: Research Objective, Research Questions, Hypothesis र Analysis बीचको सम्बन्ध जाँच्नुपर्छ।
+
+उदाहरण:
+
+Objective: To examine the relationship between employee motivation and job satisfaction.
+
+तर Analysis मा Employee Motivation र Job Satisfaction को सम्बन्ध नै परीक्षण गरिएको छैन भने त्यसलाई Major Research Consistency Issue का रूपमा देखाउनुपर्छ।
+
+E. Literature Review Validation
+
+
+
+
+
+Relevant Literature Coverage
+
+
+
+Previous Research Comparison
+
+
+
+Research Gap Identification
+
+
+
+Theoretical Framework
+
+
+
+Conceptual Framework
+
+
+
+Contradictory Findings
+
+
+
+Source Relevance
+
+
+
+Recent Literature Coverage
+
+
+
+Citation Accuracy
+
+
+
+Literature Synthesis
+
+
+
+Repeated Studies
+
+
+
+Unsupported Literature Claims
+
+यहाँ AI ले केवल Literature Review लामो छ कि छोटो भनेर मूल्याङ्कन गर्नु हुँदैन।
+
+यसले विभिन्न लेखकका निष्कर्षहरूबीच तुलना, समानता, भिन्नता र Research Gap को तार्किक सम्बन्ध जाँच्नुपर्छ।
+
+F. Research Methodology Validation
+
+यो Module विशेष महत्त्वपूर्ण छ।
+
+क्षेत्र	के जाँच्ने?
+
+Research Design	Design उपयुक्त छ?
+
+Research Approach	Qualitative/Quantitative/Mixed
+
+Population	Population स्पष्ट छ?
+
+Sample Size	उचित आधार छ?
+
+Sampling Method	Sampling Technique
+
+Data Source	Primary/Secondary
+
+Questionnaire	Objectives सँग मेल खान्छ?
+
+Variables	Independent/Dependent
+
+Measurement	Scale र Measurement
+
+Validity	Instrument Validity
+
+Reliability	Reliability Testing
+
+Ethical Approval	आवश्यक अनुमति
+
+Data Collection	प्रक्रिया स्पष्ट छ?
+
+Data Analysis	उपयुक्त Statistical Method
+
+उदाहरण: Research मा 200 respondents भनिएको छ तर Analysis मा 185 respondents मात्र प्रयोग भएको छ भने AI ले यो Inconsistency देखाउनुपर्छ।
+
+G. Statistical & SPSS Validation
+
+Advanced Module
+
+यसमा Thesis मा प्रस्तुत Statistical Analysis र उपलब्ध Raw Data दुवै जाँच्न सकिन्छ।
+
+
+
+
+
+Descriptive Statistics
+
+
+
+Mean, Median, Mode
+
+
+
+Standard Deviation
+
+
+
+Frequency Distribution
+
+
+
+Missing Values
+
+
+
+Outliers
+
+
+
+Normality Tests
+
+
+
+Reliability Analysis
+
+
+
+Cronbach's Alpha
+
+
+
+Correlation
+
+
+
+Regression
+
+
+
+ANOVA
+
+
+
+T-Test
+
+
+
+Chi-Square
+
+
+
+Hypothesis Testing
+
+
+
+P-Value Interpretation
+
+
+
+Confidence Intervals
+
+
+
+Degrees of Freedom
+
+
+
+Table Interpretation
+
+विशेष गरी यी चारवटा कुरा Cross-Validate गर्नुपर्छ:
+
+
+
+
+
+Raw Data र SPSS Output मिल्छ कि मिल्दैन?
+
+
+
+SPSS Output र Thesis Table मिल्छ कि मिल्दैन?
+
+
+
+Thesis Table र Explanation मिल्छ कि मिल्दैन?
+
+
+
+Statistical Result र Hypothesis Conclusion मिल्छ कि मिल्दैन?
+
+उदाहरण:
+
+यदि Regression Table मा p-value 0.032 छ तर व्याख्यामा p-value 0.32 लेखिएको छ भने यो Critical Numerical Inconsistency हो।
+
+तर PDF बाट निकालिएको नम्बर गलत पढिएको पनि हुन सक्छ। त्यसैले Original Table र Data जाँचेर मात्र गल्ती निश्चित गर्नुपर्छ।
+
+H. Citation & Reference Validation
+
+यो अर्को छुट्टै शक्तिशाली Module हुनुपर्छ।
+
+
+
+
+
+In-text Citation Missing
+
+
+
+Reference List Missing
+
+
+
+Citation बिना Reference
+
+
+
+Reference बिना Citation
+
+
+
+Author Name Mismatch
+
+
+
+Publication Year Mismatch
+
+
+
+Duplicate References
+
+
+
+Incorrect Journal Title
+
+
+
+Incorrect Volume/Issue
+
+
+
+Page Number Errors
+
+
+
+DOI Validation
+
+
+
+URL Validation
+
+
+
+APA Punctuation
+
+
+
+Alphabetical Ordering
+
+
+
+Hanging Indentation
+
+उदाहरण:
+
+In-text Citation: (Sharma, 2022)
+
+Reference List: Sharma, R. (2021).
+
+Major Error
+
+ Year Mismatch.
+
+तर AI ले अनुमान लगाएर 2021 लाई 2022 बनाउनु हुँदैन। वास्तविक स्रोत प्रमाणित गरेपछि मात्र सुधार प्रस्ताव गर्नुपर्छ।
+
+I. Plagiarism & Originality Analysis
+
+तपाईंले उठाउनुभएको सबैभन्दा संवेदनशील विषय यही हो।
+
+पहिला एउटा कुरा स्पष्ट गरौँ:
+
+तपाईंले आफ्नै मनले लेखेको Document लाई कुनै पनि Plagiarism Checker ले 100% सुरक्षित छ भनेर ग्यारेन्टी दिन सक्दैन।
+
+किनकि तपाईंको आफ्नै वाक्य पनि पहिले कतै प्रकाशित वाक्यसँग मिल्न सक्छ। त्यस्तै Similarity कम हुँदैमा Plagiarism नभएको प्रमाणित हुँदैन।
+
+Turnitin ले पनि Similarity Score लाई Plagiarism को अन्तिम निर्णय मान्दैन। 
+
+Turnitin+1
+
+हाम्रो प्रणालीमा निम्न सुविधाहरू राख्नुपर्छ:
+
+Feature	काम
+
+Text Similarity	उपलब्ध स्रोतसँग मिल्दोजुल्दो पाठ खोज्ने
+
+Exact Match	उस्तै वाक्य पहिचान गर्ने
+
+Paraphrase Similarity	अर्थ मिल्दोजुल्दो पाठ पहिचान गर्ने
+
+Citation Check	स्रोत उल्लेख भएको छ कि छैन
+
+Quotation Check	Direct Quote सही छ कि छैन
+
+Self-Reuse Check	प्रयोगकर्ताका पुराना Document सँग तुलना
+
+Source Attribution	मिलेको स्रोत देखाउने
+
+Similarity Exclusion	References र Quotes छुट्याउने
+
+Originality Review	मौलिक योगदानको मूल्याङ्कनमा सहयोग गर्ने
+
+एउटा अत्यन्तै महत्त्वपूर्ण Design Decision:
+
+हामीले Plagiarism बाट बच्ने नाममा AI Paraphrasing वा शब्द परिवर्तन गरेर Similarity Score घटाउने सुविधा बनाउनु हुँदैन।
+
+त्यसको सट्टा:
+
+
+
+
+
+वास्तविक लेखकको विचार सुरक्षित राख्ने।
+
+
+
+आवश्यक Citation थप्न सुझाव दिने।
+
+
+
+Quotation आवश्यक छ भने देखाउने।
+
+
+
+गलत Attribution सच्याउने।
+
+
+
+प्रयोगकर्ताले लेखेको मौलिक विचार नबिगार्ने।
+
+यसरी Academic Integrity सुरक्षित रहन्छ।
+
+J. AI-Generated Content Transparency
+
+यो Plagiarism भन्दा फरक विषय हो।
+
+
+
+
+
+AI Assistance Disclosure
+
+
+
+AI-generated text को प्रयोगसम्बन्धी संस्थागत नियम
+
+
+
+Human-authored Content र AI-assisted Editing को अभिलेख
+
+
+
+Citation Verification
+
+
+
+Fabricated Reference Detection
+
+
+
+Unsupported AI-generated Claims
+
+AI Detector ले कुनै वाक्य AI ले लेखेको हो भनेर निश्चित रूपमा प्रमाणित गर्न सक्दैन। त्यसैले यस्तो परिणामलाई निर्णायक प्रमाण नभई Uncertain Indicator का रूपमा देखाउनुपर्छ।
+
+K. Formatting & Layout Validation
+
+तपाईंले भन्नुभएको Line, Spacing र Page-wise Inspection यहीँ पर्छ।
+
+10
+
+परीक्षण	विवरण
+
+Page Size	A4 वा University ले तोकेको Size
+
+Margins	चारैतिरको Margin
+
+Line Spacing	1.0, 1.5 वा 2.0
+
+Paragraph Spacing	Before/After
+
+Font Family	Font Consistency
+
+Font Size	Heading र Body
+
+Heading Style	Heading Level
+
+Indentation	First-line/Hanging
+
+Alignment	Left/Center/Justified
+
+Page Break	सही ठाउँमा
+
+Section Break	Header/Footer परिवर्तन
+
+Page Number	सही क्रम
+
+Header/Footer	निर्धारित ढाँचा
+
+Table Layout	Page भित्र अटेको छ?
+
+Figure Layout	Image Cut भएको छ?
+
+Blank Pages	अनावश्यक खाली Page
+
+Widow/Orphan	एक्लिएका Paragraph Lines
+
+यसले केवल Document को Text होइन, वास्तविक पेजको दृश्य स्वरूप पनि जाँच्नुपर्छ।
+
+L. Table, Figure & Image Validation
+
+
+
+
+
+Table Numbering
+
+
+
+Figure Numbering
+
+
+
+Caption
+
+
+
+Source Attribution
+
+
+
+Cross-reference
+
+
+
+Duplicate Table
+
+
+
+Missing Figure
+
+
+
+Image Resolution
+
+
+
+Table Overflow
+
+
+
+Inconsistent Table Design
+
+
+
+Table Mention in Text
+
+
+
+Figure Mention in Text
+
+उदाहरण: Chapter 4 मा Table 4.5 छ तर Table 4.3 र 4.4 हराएका छन् भने नम्बरिङको समस्या देखाउने।
+
+M. Cross-Chapter Consistency
+
+यो सुविधाले सामान्य Grammar Checker भन्दा धेरै मूल्य दिन्छ।
+
+उदाहरण:
+
+
+
+
+
+Chapter 1: Sample Size = 200
+
+
+
+Chapter 3: Sample Size = 200
+
+
+
+Chapter 4: Sample Size = 185
+
+
+
+Chapter 5: Sample Size = 190
+
+AI ले सबै Chapter तुलना गरेर यस्तो रिपोर्ट दिनुपर्छ:
+
+Sample Size Inconsistency
+
+Major
+
+Chapter 1	200
+
+Chapter 3	200
+
+Chapter 4	185
+
+Chapter 5	190
+
+Suggested Action: Original Dataset र Methodology हेरेर सही Sample Size पुष्टि गर्नुहोस्।
+
+यसैगरी Variables, Objectives, Hypothesis, Tables, Figures, Dates, Percentages र Terminology पनि Cross-Check गर्नुपर्छ।
+
+N. Ethical & Research Integrity Validation
+
+
+
+
+
+Informed Consent
+
+
+
+Participant Confidentiality
+
+
+
+Anonymization
+
+
+
+Research Ethics Approval
+
+
+
+Data Protection
+
+
+
+Sensitive Data Exposure
+
+
+
+Conflict of Interest
+
+
+
+Funding Disclosure
+
+
+
+Fabricated Data Indicators
+
+
+
+Inconsistent Data Reporting
+
+
+
+Citation Integrity
+
+नेपालमा गरिएको Research का लागि सम्बन्धित University, Research Ethics Committee र लागू हुने राष्ट्रिय कानुन/नीतिका नियमहरू पनि Profile अनुसार जोड्न सकिन्छ।
+
+O. Final Submission Validation
+
+अन्तिममा Document Submission Ready छ कि छैन भनेर जाँच्ने।
+
+
+
+
+
+Required Chapters Complete
+
+
+
+All References Present
+
+
+
+All Tables Numbered
+
+
+
+All Figures Numbered
+
+
+
+TOC Updated
+
+
+
+Page Numbering Correct
+
+
+
+Formatting Consistent
+
+
+
+Spelling Review Complete
+
+
+
+Appendix Present
+
+
+
+Final File Integrity
+
+
+
+University Checklist Complete
+
+P. Document Accessibility & Technical Validation
+
+यो पनि छुटाउन हुँदैन।
+
+
+
+
+
+PDF Searchable छ कि छैन?
+
+
+
+Font Embedded छ कि छैन?
+
+
+
+Image Alt Text
+
+
+
+Heading Structure
+
+
+
+Reading Order
+
+
+
+Document Metadata
+
+
+
+Broken Hyperlinks
+
+
+
+Corrupted Document
+
+
+
+Password Protection
+
+
+
+Unreadable Scanned Pages
+
+
+
+OCR Confidence
+
+
+
+
+
+Page-by-Page Error Detection System
+
+यो तपाईंको एप्लिकेसनको सबैभन्दा महत्त्वपूर्ण User Interface हुनुपर्छ।
+
+प्रयोगकर्ताले Thesis Upload गरेपछि सम्पूर्ण Document को Page-wise Report आउनुपर्छ।
+
+content.thoughtriver.com
+
+यसको Layout यस्तो प्रस्ताव गर्छु:
+
+Thesis Review Workspace
+
+Illustrative UI
+
+Research_Thesis_Final.docx
+
+Page 24 / 120
+
+DOCUMENT PREVIEW
+
+CHAPTER FOUR
+
+DATA ANALYSIS AND PRESENTATION
+
+The study was conducted among 200 respondents...
+
+Sample size discrepancy detected.
+
+The findings indicate that...
+
+AI FINDINGS
+
+Major
+
+Issue #024
+
+Sample Size Inconsistency
+
+Page 24 · Chapter 4
+
+Minor
+
+Issue #025
+
+Paragraph Spacing
+
+Page 24 · Formatting
+
+Suggestion
+
+Issue #026
+
+Academic Writing Clarity
+
+Issue Detail
+
+
+
+
+
+Original: प्रयोगकर्ताले लेखेको वास्तविक Text
+
+
+
+Problem: किन गलत छ?
+
+
+
+Rule: कुन Standard लागू हुन्छ?
+
+
+
+Suggested Fix: सुधारिएको Text वा Formatting
+
+
+
+Evidence: नियम वा स्रोत
+
+  Accept
+
+  Reject
+
+  Edit Manually
+
+  Ignore
+
+  यो प्रस्तावित Interface को उदाहरण हो, वास्तविक Thesis परीक्षणको नतिजा होइन।
+
+हरेक Error को रिपोर्टमा यी विवरण हुनुपर्छ
+
+Field	विवरण
+
+Issue ID	प्रत्येक गल्तीको छुट्टै नम्बर
+
+Page	कुन पेजमा छ
+
+Section	कुन Chapter/Heading मा छ
+
+Location	Paragraph, Table, Sentence
+
+Original Content	वास्तविक लेखिएको सामग्री
+
+Error Type	Formatting, Grammar, Citation आदि
+
+Severity	Critical, Major, Minor, Suggestion
+
+Rule	उल्लङ्घन भएको नियम
+
+Evidence	नियमको आधिकारिक स्रोत
+
+Explanation	गल्ती किन भयो
+
+Recommendation	कसरी सुधार गर्ने
+
+Confidence	AI कति विश्वस्त छ
+
+Action	Accept, Reject, Manual Edit
+
+महत्त्वपूर्ण: Page Number मात्र राखेर पुग्दैन। PDF को Page 24 र Word को Printed Page 20 फरक हुन सक्छ। त्यसैले System ले Original Page Index, Printed Page Number र Section Location तीनवटै सुरक्षित राख्नुपर्छ।
+
+
+
+
+
+Accept All, Manual Edit र Original Document Protection
+
+तपाईंले खोज्नुभएको मुख्य Workflow यस्तो हुनुपर्छ।
+
+Controlled Document Editing
+
+
+
+
+
+Upload Document
+
+   DOCX वा PDF Upload गर्ने।
+
+
+
+
+
+Read & Analyze
+
+   Document को संरचना, Content, Layout र Rules जाँच्ने।
+
+
+
+
+
+Generate Validation Report
+
+   प्रत्येक Page र Section को गल्ती देखाउने।
+
+
+
+
+
+Review Recommendations
+
+   कुन सुझाव लागू गर्ने भनेर प्रयोगकर्ताले निर्णय गर्ने।
+
+
+
+
+
+User Approval
+
+   Accept, Reject, Edit Manually वा Accept All गर्ने।
+
+
+
+
+
+Apply Changes
+
+   स्वीकृत सुझाव मात्र लागू गर्ने।
+
+
+
+
+
+Re-Validate
+
+   सुधारपछि फेरि सम्पूर्ण Document जाँच्ने।
+
+
+
+
+
+Export Final Document
+
+   नयाँ DOCX/PDF Export गर्ने।
+
+Accept All मा विशेष सावधानी
+
+Accept All ले सबै प्रकारका सुझाव अन्धाधुन्ध लागू गर्नु हुँदैन।
+
+यसलाई तीन भागमा विभाजन गरौँ:
+
+
+
+
+
+Accept All Formatting: स्वीकृत Formatting परिवर्तन मात्र।
+
+
+
+Accept All Language: Grammar र Spelling सुधार मात्र।
+
+
+
+Accept All Selected: प्रयोगकर्ताले छानेका सबै सुधार।
+
+Critical Academic Content, Research Results, Numerical Data, Citations र References लाई छुट्टै पुष्टि नगरी स्वतः परिवर्तन नगर्ने।
+
+Version Control पनि आवश्यक छ
+
+उदाहरण:
+
+Version	विवरण
+
+V1	Original Document
+
+V2	Formatting Fixes
+
+V3	Grammar Fixes
+
+V4	Citation Fixes
+
+V5	Final Approved Document
+
+प्रत्येक परिवर्तनको पुरानो र नयाँ अवस्था सुरक्षित हुनुपर्छ।
+
+प्रयोगकर्ताले कुनै पनि समयमा Undo, Redo वा पुरानो Version Restore गर्न सक्नुपर्छ।
+
+
+
+
+
+Document Format: DOCX, PDF र अन्य फाइल
+
+तपाईंले Document Folder वा PDF पठाउन सकिने भन्नुभएको छ। त्यसैले System ले धेरै प्रकारका फाइल Support गर्नुपर्छ।
+
+Format	पढ्ने	जाँच्ने	सुधार लागू गर्ने
+
+DOCX	Yes	Full	Yes
+
+PDF	Yes	Full*	Limited
+
+DOC	Yes	Yes	Convert first
+
+TXT	Yes	Content only	Yes
+
+RTF	Yes	Content + Format	Yes
+
+ODT	Yes	Content + Format	Yes
+
+XLSX	Yes	Data Analysis	Yes
+
+CSV	Yes	Data Analysis	Yes
+
+PNG/JPG	OCR	Extracted content	Not directly
+
+ZIP	Yes	Supported files inside	Depends
+
+PDF मा Text, Layout, Tables र Images जाँच्न सकिन्छ, तर Scanned PDF को OCR शुद्धता फरक हुन सक्छ।
+
+मेरो सिफारिस: DOCX लाई Primary Editing Format बनाउनुहोस् र PDF लाई Primary Review/Preview Format बनाउनुहोस्।
+
+किन?
+
+DOCX मा Paragraph, Heading, Style, Table, Section Break, Header, Footer र Page Number जस्ता संरचनाहरू छुट्टाछुट्टै नियन्त्रण गर्न सकिन्छ।
+
+PDF मा वास्तविक पेज कस्तो देखिएको छ भनेर जाँच्न सजिलो हुन्छ, तर त्यसलाई सीधै सम्पादन गर्दा Layout बिग्रन सक्छ।
+
+Folder Upload
+
+एउटा Thesis को सम्पूर्ण Folder नै Upload गर्न मिल्नुपर्छ।
+
+उदाहरण:
+
+My_Thesis/
+
+│
+
+├── Thesis_Final.docx
+
+├── Thesis_Final.pdf
+
+│
+
+├── Research_Data/
+
+│   ├── Raw_Data.xlsx
+
+│   └── SPSS_Output.pdf
+
+│
+
+├── References/
+
+│   ├── Research_Papers/
+
+│   └── Books/
+
+│
+
+├── Questionnaire/
+
+│   └── Questionnaire.docx
+
+│
+
+└── University_Guidelines/
+
+    └── Thesis_Guidelines.pdf
+
+System ले यी सबै फाइलबीच सम्बन्ध स्थापित गर्न सक्नुपर्छ।
+
+उदाहरणका लागि, Thesis मा लेखिएको Sample Size र Raw Dataset मा भएको वास्तविक Sample Size तुलना गर्न सकिन्छ।
+
+
+
+
+
+Rules & Regulations Engine
+
+यो सिस्टमको Brain हुनुपर्छ।
+
+एउटा गल्तीलाई AI को व्यक्तिगत अनुमानका आधारमा गलत घोषणा गर्नु हुँदैन। प्रत्येक Validation को पछाडि लागू हुने Rule हुनुपर्छ।
+
+म Rules लाई पाँच तहमा राख्ने प्रस्ताव गर्छु।
+
+Level 1 — University Requirements
+
+आफ्नो University को आधिकारिक Thesis Guideline
+
+Level 2 — Academic Style Standards
+
+APA 7, IEEE, Harvard, Chicago, Vancouver आदि
+
+Level 3 — Research Methodology
+
+Research Design, Methods, Statistics, Ethics
+
+Level 4 — Institutional & Legal Policies
+
+लागू हुने राष्ट्रिय कानुन, Privacy, Research Ethics
+
+Level 5 — User Custom Rules
+
+प्रयोगकर्ताले निर्धारण गरेका अतिरिक्त नियम
+
+यी तहहरू सधैँ एकअर्कासँग मिल्छन् भन्ने छैन। उदाहरणका लागि University ले APA को सामान्य नियमभन्दा फरक Margin माग्न सक्छ। यस्तो अवस्थामा University को स्पष्ट निर्देशन प्राथमिक हुनुपर्छ।
+
+System ले Conflicting Rules भेटेमा आफैँ एउटा छान्ने होइन, Conflict देखाउनुपर्छ।
+
+Rules Engine मा प्रत्येक नियमको विवरण
+
+{
+
+  "rule_id": "APA7-FORMAT-001",
+
+  "category": "formatting",
+
+  "standard": "APA 7",
+
+  "rule_name": "Page Margins",
+
+  "expected_value": "1 inch",
+
+  "severity": "major",
+
+  "scope": "entire_document",
+
+  "auto_fix_allowed": true,
+
+  "requires_approval": true,
+
+  "source_url": "official_rule_source",
+
+  "version": "7th Edition"
+
+}
+
+यो उदाहरणले Rules लाई Code भित्र Hardcode नगरी Database बाट व्यवस्थापन गर्न सकिने देखाउँछ।
+
+हरेक Rule मा यी सुविधाहरू हुनुपर्छ:
+
+
+
+
+
+Official Source Link
+
+
+
+Edition/Version
+
+
+
+Effective Date
+
+
+
+Applicability
+
+
+
+Rule Priority
+
+
+
+Validation Logic
+
+
+
+Auto-Fix Permission
+
+
+
+Evidence
+
+
+
+Last Verified Date
+
+यसरी APA 7, IEEE वा University Guideline परिवर्तन हुँदा सम्पूर्ण एप्लिकेसनको Code परिवर्तन नगरी Rules Update गर्न सकिन्छ।
+
+
+
+
+
+Plagiarism, Privacy र Original Writing सुरक्षा
+
+तपाईंको मुख्य चिन्ता यो हो कि तपाईंले आफ्नो मनले लेखेको Thesis अपलोड गर्दा त्यसको Data अरूले प्रयोग नगरून् वा अनावश्यक रूपमा अनलाइन प्रकाशित नहोस्।
+
+यसका लागि म निम्न Security Architecture सिफारिस गर्छु।
+
+Privacy-First Document Processing
+
+Private Document Upload
+
+Encrypted Storage
+
+Private User Workspace
+
+Controlled AI Processing
+
+Private Validation Report
+
+अनिवार्य Security Features
+
+
+
+
+
+User Documents सार्वजनिक Database मा नराख्ने।
+
+
+
+User को अनुमति बिना Document सार्वजनिक नगर्ने।
+
+
+
+AI Provider लाई पठाइने Data मा Privacy Controls लागू गर्ने।
+
+
+
+सम्भव भएसम्म Local Processing को विकल्प दिने।
+
+
+
+Encryption at Rest र Encryption in Transit प्रयोग गर्ने।
+
+
+
+Document Delete गर्ने स्पष्ट विकल्प दिने।
+
+
+
+Uploaded Document लाई Model Training मा प्रयोग गर्न नदिने नीति राख्ने।
+
+
+
+प्रत्येक Document को Access Permission नियन्त्रण गर्ने।
+
+
+
+Audit Logs राख्ने।
+
+
+
+Document Retention Policy प्रयोगकर्ताले नियन्त्रण गर्न सक्ने बनाउने।
+
+ध्यान दिनुपर्ने कुरा: Encryption ले मात्र बाह्य AI Provider मा Data प्रयोग वा Retention नहुने ग्यारेन्टी गर्दैन। त्यसका लागि सम्बन्धित Provider को API Data Policy, Retention Terms र Contract पनि जाँच्नुपर्छ।
+
+Plagiarism Check कसरी गर्ने?
+
+तीनवटा छुट्टाछुट्टै विकल्प दिनुपर्छ:
+
+Option 1: Private Originality Check
+
+प्रयोगकर्ताको आफ्नै पुरानो Document वा आफ्नै Database सँग तुलना।
+
+Option 2: External Similarity Check
+
+कानुनी पहुँच भएको External Similarity Service वा Academic Database प्रयोग गर्ने।
+
+Option 3: Citation & Attribution Audit
+
+Thesis मा लेखिएका दाबी, Citation र Reference बीचको सम्बन्ध जाँच्ने।
+
+अत्यन्त महत्त्वपूर्ण सीमा: हाम्रो आफ्नै सिस्टमले इन्टरनेटका सबै प्रकाशित Thesis, बन्द Academic Journals र Turnitin को Student Repository पहुँच गर्न सक्दैन। त्यस्तो पहुँचका लागि सम्बन्धित Provider सँग आधिकारिक Integration वा License चाहिन्छ।
+
+त्यसैले हाम्रो App ले आफ्नो Similarity Result लाई Turnitin को Result भनेर प्रस्तुत गर्नु हुँदैन।
+
+
+
+
+
+AI Architecture: कसरी बनाउने?
+
+मेरो विचारमा सम्पूर्ण Document एउटा AI Model मा पठाएर जाँच्ने Architecture गलत हुन्छ।
+
+किनकि 150 पेजको Thesis मा Formatting, Statistics, Citations, Research Logic र Plagiarism सबै एकैपटक जाँच्दा केही गल्ती छुट्न सक्छन्।
+
+हामीले Multi-Engine Architecture प्रयोग गर्नुपर्छ।
+
+Document Ingestion Engine
+
+DOCX / PDF / ZIP / XLSX / Images
+
+Document Parsing & Structure Engine
+
+Text, Tables, Figures, Page Layout, Metadata
+
+Validation Orchestrator
+
+कुन Document मा कुन प्रकारको परीक्षण चलाउने भन्ने नियन्त्रण।
+
+Formatting Engine
+
+Academic Writing AI
+
+Citation Engine
+
+Research Logic AI
+
+Statistics Engine
+
+Similarity Engine
+
+Ethics Engine
+
+Consistency Engine
+
+Evidence & Rule Validation Engine
+
+हरेक Finding लाई नियम, प्रमाण र Location सँग जोड्ने।
+
+Review & Approval Interface
+
+Accept / Reject / Edit / Accept All
+
+Document Patch & Export Engine
+
+स्वीकृत सुधार मात्र लागू गर्ने र नयाँ फाइल बनाउने।
+
+कुन Technology प्रयोग गर्ने?
+
+तपाईंको Linux-based Development Environment लाई ध्यानमा राखेर यस्तो Technology Stack उपयुक्त हुन्छ।
+
+Component	Recommended Technology
+
+Frontend	React + TypeScript
+
+UI	Tailwind CSS + shadcn/ui
+
+Document Editor	Tiptap / ProseMirror
+
+DOCX Processing	python-docx + OOXML
+
+PDF Processing	PyMuPDF + pdfplumber
+
+OCR	Tesseract / PaddleOCR
+
+Backend	Python + FastAPI
+
+Database	PostgreSQL
+
+Vector Search	pgvector
+
+Background Jobs	Celery + Redis
+
+File Storage	MinIO / S3-compatible
+
+Statistical Analysis	Python + SciPy + Statsmodels
+
+DOCX Generation	python-docx + OOXML
+
+PDF Export	LibreOffice headless
+
+Testing	Pytest + Playwright
+
+विशेष सिफारिस: DOCX Formatting Validation का लागि python-docx मात्र पर्याप्त हुँदैन। OOXML Structure पनि पढ्न सक्ने Engine बनाउनुपर्छ। किनकि वास्तविक Word Document मा Section Break, Header/Footer, Page Layout, Numbering र Advanced Styles को संरचना XML भित्र हुन्छ।
+
+PDF Rendering का लागि LibreOffice र वास्तविक Page Verification का लागि PDF Parser तथा Visual Comparison प्रयोग गर्नुपर्छ।
+
+AI Model Strategy
+
+हामीले एउटा मात्र Model मा निर्भर हुनु हुँदैन।
+
+
+
+
+
+Advanced Reasoning Model: Research Logic र Complex Academic Review।
+
+
+
+Fast Model: Grammar, Spelling र सामान्य Text Review।
+
+
+
+Embedding Model: Semantic Similarity र Literature Search।
+
+
+
+OCR Model: Scanned Documents।
+
+
+
+Statistical Engine: Mathematical र Statistical Verification।
+
+
+
+Rule Engine: Exact Formatting तथा Citation Rules।
+
+Gemini, OpenAI र OpenRouter मार्फत उपलब्ध Models लाई Provider Adapter बाट जोड्न सकिन्छ। तर हरेक Model को Output लाई एउटै Validation Schema मा रूपान्तरण गर्नुपर्छ।
+
+AI ले सुझाव दिएको छ भन्दैमा त्यो सही हुन्छ भन्ने हुँदैन। Evidence Verification अनिवार्य हुनुपर्छ।
+
+
+
+
+
+Document Editor: Word र Google Docs जस्तो अनुभव
+
+तपाईंले चाहनुभएको अर्को विशेषता भनेको एप्लिकेसनभित्रै Document Edit गर्न सकिने सुविधा हो।
+
+quantrimang.com
+
+यसमा निम्न सुविधाहरू राख्नुपर्छ:
+
+Feature	Function
+
+Rich Text Editor	Document लेख्ने र सम्पादन गर्ने
+
+Page View	वास्तविक पेज हेर्ने
+
+Word Count	शब्द गणना
+
+Styles	Heading 1, 2, 3 आदि
+
+Font Control	Font, Size, Color
+
+Paragraph	Spacing, Indentation
+
+Page Layout	Margins, Orientation
+
+Table Editor	Table बनाउने र सुधार्ने
+
+Image Editor	Image र Caption व्यवस्थापन
+
+Citation Manager	Citation थप्ने
+
+Reference Manager	References व्यवस्थापन
+
+Track Changes	परिवर्तनको इतिहास
+
+Comments	टिप्पणी थप्ने
+
+AI Assistant	सुधार सुझाव दिने
+
+Version History	पुरानो Document फर्काउने
+
+Export	DOCX/PDF
+
+तर एउटा महत्त्वपूर्ण Engineering निर्णय छ।
+
+Tiptap मा Document लेख्न र सम्पादन गर्न सकिन्छ, तर त्यसले आफैँ Microsoft Word को सम्पूर्ण Pagination र DOCX Layout नक्कल गर्दैन।
+
+त्यसैले हामीले दुईवटा छुट्टाछुट्टै दृश्य बनाउनुपर्छ:
+
+
+
+
+
+Editing View: Tiptap-based Editor।
+
+
+
+Print Preview View: वास्तविक DOCX/PDF Rendering।
+
+अन्तिम Document को Formatting सत्यापन Rendering बाट गर्नुपर्छ, केवल Editor को दृश्यबाट होइन।
+
+
+
+
+
+Dashboard र Validation Report
+
+प्रयोगकर्ताले आफ्नो Thesis को समग्र अवस्था एकै ठाउँमा बुझ्न सक्नुपर्छ।
+
+Academic Quality Dashboard
+
+120
+
+Pages Analyzed
+
+18
+
+Critical/Major Issues
+
+42
+
+Minor Issues
+
+31
+
+Suggestions
+
+Validation Categories
+
+Document Structure
+
+95%
+
+APA Formatting
+
+78%
+
+Citation Validation
+
+84%
+
+Academic Writing
+
+89%
+
+Research Consistency
+
+72%
+
+Statistical Validation
+
+90%
+
+Illustrative dashboard only. वास्तविक Validation बाट आएको Score होइन।
+
+यहाँ एउटा सुधार गर्नुपर्ने कुरा छ: सबै Category लाई एउटै Academic Quality Score मा मिसाउनु हुँदैन।
+
+Formatting ठीक छ भन्दैमा Research राम्रो छ भन्ने हुँदैन। त्यसैले प्रत्येक Category को छुट्टै Score र Evidence हुनुपर्छ।
+
+Export गर्न मिल्ने Report
+
+
+
+
+
+Complete Thesis Audit Report (PDF)
+
+
+
+Page-by-Page Error Report (PDF)
+
+
+
+Formatting Checklist (DOCX/PDF)
+
+
+
+Citation and Reference Report
+
+
+
+Statistical Validation Report
+
+
+
+Research Consistency Report
+
+
+
+Approved Changes Report
+
+
+
+Original vs Corrected Document Comparison
+
+
+
+
+
+Development Roadmap: कुन क्रमले बनाउने?
+
+मेरो सल्लाहमा एकैपटक सबै १६ वटा Modules बनाउने प्रयास नगर्नुहोस्। त्यसो गर्दा Project जटिल हुन्छ र परीक्षण गर्न गाह्रो हुन्छ।
+
+यसलाई चरणबद्ध रूपमा विकास गर्नुपर्छ।
+
+Phase	Development	Priority
+
+1	DOCX/PDF Upload & Parsing	Critical
+
+2	Document Structure Detection	Critical
+
+3	Page-wise Validation Report	Critical
+
+4	APA/University Formatting Rules	Critical
+
+5	Accept/Reject/Manual Edit	Critical
+
+6	Safe DOCX Export & Versioning	Critical
+
+7	Grammar & Academic Writing AI	High
+
+8	Citation & Reference Validation	High
+
+9	Cross-Chapter Consistency	High
+
+10	Statistical & SPSS Validation	High
+
+11	Similarity & Originality Integration	High
+
+12	Research Ethics & AI Transparency	High
+
+13	Advanced Document Editor	High
+
+14	Multi-University Rule Library	High
+
+15	Advanced Collaboration & Cloud	Later
+
+पहिलो Version मा के हुनैपर्छ?
+
+म MVP मा यी सुविधाहरू अनिवार्य राख्थेँ:
+
+
+
+
+
+DOCX/PDF Upload।
+
+
+
+University Guideline Upload।
+
+
+
+APA 7 Validation।
+
+
+
+Page-by-Page Error Detection।
+
+
+
+Grammar र Academic Writing Review।
+
+
+
+Citation–Reference Cross-Check।
+
+
+
+Table of Contents र Page Number Validation।
+
+
+
+Accept/Reject/Manual Editing।
+
+
+
+Accept All Selected।
+
+
+
+Original Document Protection।
+
+
+
+DOCX/PDF Export।
+
+
+
+Final Re-Validation।
+
+यसले एउटा वास्तविक Thesis को उपयोगी Validation गर्न सक्ने पहिलो संस्करण दिन्छ।
+
+
+
+
+
+Testing & Quality Assurance: एप्लिकेसन आफैँ कसरी परीक्षण गर्ने?
+
+यो एप्लिकेसनले Thesis जाँच्ने भएकाले हाम्रो आफ्नै एप्लिकेसन पनि कठोर परीक्षणबाट पास हुनुपर्छ।
+
+म निम्न Testing System राख्नेछु।
+
+Testing	के परीक्षण गर्ने?
+
+Unit Testing	प्रत्येक Validation Rule सही छ?
+
+Integration Testing	सबै Engine बीच Data मिल्छ?
+
+Document Testing	DOCX/PDF सही पढ्छ?
+
+Pagination Testing	Page Number सही छ?
+
+Formatting Testing	Margin, Spacing आदि सही छ?
+
+AI Accuracy Testing	AI ले गल्ती सही पत्ता लगाउँछ?
+
+False Positive Testing	सही Content लाई गल्ती भनिरहेको छ?
+
+False Negative Testing	वास्तविक गल्ती छुटेको छ?
+
+Patch Testing	स्वीकृत सुधार मात्र लागू हुन्छ?
+
+Regression Testing	सुधारपछि अर्को भाग बिग्रिएको छ?
+
+Security Testing	निजी Document सुरक्षित छ?
+
+Performance Testing	300 पेजको Thesis कति समयमा जाँच्छ?
+
+विशेष गरी तीनवटा कुरा म अत्यन्तै महत्त्वपूर्ण मान्छु:
+
+
+
+
+
+False Positive: सही Citation लाई गलत भन्यो भने विश्वास घट्छ।
+
+
+
+
+
+False Negative: वास्तविक गल्ती छुट्यो भने एप्लिकेसनको मुख्य उद्देश्य नै असफल हुन्छ।
+
+
+
+
+
+Document Integrity: एउटा Paragraph सुधार्दा अरू Page, Header, Footer, Table वा Numbering बिग्रनु हुँदैन।
+
+यसका लागि हामीले 20, 50, 100, 200 र 300 पेजका विभिन्न Test Documents बनाएर परीक्षण गर्नुपर्छ।
+
+
+
+
+
+थप राख्नुपर्ने Professional Features
+
+दीर्घकालीन हिसाबले म यी सुविधाहरू पनि प्रस्ताव गर्छु।
+
+
+
+
+
+University Profile Library: नेपालका विभिन्न University का Thesis Guidelines।
+
+
+
+Standard Comparison: एउटै Thesis APA 7 र University Guideline दुवैअनुसार जाँच्ने।
+
+
+
+Supervisor Review Mode: Supervisor ले Comment र Approval दिन सक्ने।
+
+
+
+Researcher Workspace: एउटै Research का धेरै Version व्यवस्थापन गर्ने।
+
+
+
+Reference Verification: DOI, Crossref र उपलब्ध Academic Metadata बाट स्रोत जाँच्ने।
+
+
+
+Citation Import: Zotero, RIS, BibTeX आदि Support।
+
+
+
+SPSS Integration: Raw Data, Output र Thesis Results तुलना गर्ने।
+
+
+
+AI Explanation: प्रत्येक गल्ती किन गलत हो भन्ने सिकाउने।
+
+
+
+Rule Update Center: Standards परिवर्तन हुँदा Rules Update गर्ने।
+
+
+
+Offline Mode: संवेदनशील Document का लागि Local Processing।
+
+
+
+Audit Trail: कसले, कहिले, कुन परिवर्तन स्वीकृत गर्‍यो भन्ने रेकर्ड।
+
+
+
+Blind Review Mode: परीक्षकलाई लेखकको व्यक्तिगत विवरण नदेखाई Review गर्न सक्ने।
+
+एउटा थप कुरा: Thesis को University Guidelines, APA 7 र लागू हुने कानूनको वास्तविक आधिकारिक संस्करण नै प्रयोग गर्नुपर्छ। इन्टरनेटमा भेटिएको सामान्य Blog लाई Regulatory Authority मान्नु हुँदैन।
+
+
+
+
+
+मेरो अन्तिम प्राविधिक सिफारिस
+
+म यो Project लाई सामान्य AI Writing Assistant को रूपमा होइन, Academic Document Quality Assurance & Controlled Editing Platform का रूपमा विकास गर्नेछु।
+
+यसका पाँच मुख्य आधार हुनेछन्:
+
+
+
+
+
+Document Intelligence
+
+
+
+Academic Standards & Rules Engine
+
+
+
+Evidence-Based AI Validation
+
+
+
+User-Controlled Document Editing
+
+
+
+Privacy & Document Integrity
+
+सबैभन्दा महत्त्वपूर्ण कुरा, AI ले आफूलाई अन्तिम Academic Examiner ठान्नु हुँदैन। यसले प्रमाणसहित सम्भावित गल्ती देखाउने, लागू हुने नियम बताउने र सुधार प्रस्ताव गर्ने हो। अन्तिम शैक्षिक निर्णय अनुसन्धानकर्ता, Supervisor वा सम्बन्धित संस्थाकै हुन्छ।
+
+
+
+
+
+अब तपाईंको वास्तविक Thesis परीक्षण गरौँ
+
+तपाईंले आफ्नो Thesis पठाउनुभएपछि म माथिको अवधारणालाई व्यवहारमा लागू गरेर परीक्षण गर्न सक्छु।
+
+Thesis Audit – Document Submission
+
+Ready for document review
+
+तपाईंले पठाउन सक्ने फाइलहरू:
+
+
+
+
+
+DOCX — प्राथमिकता
+
+
+
+PDF — Page Layout जाँचका लागि
+
+
+
+ZIP — सम्पूर्ण Research Folder का लागि
+
+
+
+XLSX / CSV — Raw Data र Statistical Analysis का लागि
+
+
+
+SPSS Output — उपलब्ध भएमा
+
+
+
+University Thesis Guidelines — अत्यन्तै उपयोगी
+
+म परीक्षण गर्ने मुख्य विषयहरू:
+
+Validation Coverage
+
+12/12 चयनित
+
+[x] प्रत्येक Page को Formatting र Layout
+
+[x] Chapter-wise Structure र Content
+
+[x] APA 7 तथा University Rules
+
+[x] Introduction देखि Conclusion सम्मको Research Logic
+
+[x] Research Objectives र Questions को Consistency
+
+[x] Literature Review र Research Gap
+
+[x] Research Methodology
+
+[x] SPSS, Tables र Statistical Results
+
+[x] Citation तथा Reference Verification
+
+[x] Plagiarism र Similarity सम्बन्धी सम्भावित जोखिम
+
+[x] Grammar, Spelling र Academic Writing
+
+[x] Page Number, Header, Footer र Spacing
+
+परीक्षण क्षेत्र पुष्टि गर्नुहोस्
+
+फाइल पाएपछि मेरो कामको क्रम:
+
+
+
+
+
+पहिले सम्पूर्ण Document को संरचना बुझ्ने।
+
+
+
+University Guideline र लागू हुने Standard पहिचान गर्ने।
+
+
+
+प्रत्येक Page मा भएका गल्ती छुट्टाछुट्टै पहिचान गर्ने।
+
+
+
+प्रत्येक गल्तीको कारण र आधिकारिक नियम देखाउने।
+
+
+
+Original Text र Proposed Correction तुलना गरेर दिने।
+
+
+
+सम्पूर्ण Findings को Page-wise Audit Report बनाउने।
+
+
+
+कुन गल्ती Critical, Major र Minor हो छुट्याउने।
+
+तपाईंको स्पष्ट अनुमति नआएसम्म Original Thesis मा कुनै परिवर्तन गरिने छैन।
+
+एउटा कुरा विशेष रूपमा: तपाईंको Thesis सँगै University को Official Thesis Guideline पनि पठाउनुहोस्। यसले APA 7 मात्र होइन, तपाईंको University ले मागेको वास्तविक Margin, Font, Spacing, Chapter Structure र Reference Format अनुसार जाँच गर्न मद्दत गर्छ।
+
+आधिकारिक आधारका लागि:
+
+
+
+
+
+APA 7 – Official Paper Formatting
+
+
+
+APA 7 – Student Paper Setup Guide
+
+
+
+Turnitin – Similarity Score Interpretation
+
+मेरो सुझाव: पहिले तपाईंको एउटा वास्तविक Thesis मा पूर्ण Audit गरौँ। त्यसबाट कुन Validation Rule कति प्रभावकारी छ, कुन गल्ती छुट्छ र कुन सुझाव गलत आउँछ भन्ने थाहा हुन्छ। त्यसपछि त्यही वास्तविक परीक्षणको आधारमा एप्लिकेसनको Development Specification र Implementation सुरु गर्नु सबैभन्दा व्यावहारिक हुन्छ।
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+
+
+Validation प्राथमिकता निश्चित
+
+तपाईंको Thesis परीक्षणका लागि उल्लेखित सबै १२ वटा Validation क्षेत्र प्राथमिकतामा राखिनेछन्।
+
+परीक्षण गर्ने प्रक्रिया
+
+
+
+
+
+सम्पूर्ण Document पढेर संरचना पहिचान गर्ने।
+
+
+
+प्रत्येक Page र Chapter छुट्टाछुट्टै जाँच्ने।
+
+
+
+APA 7 र University Guideline बीच तुलना गर्ने।
+
+
+
+Research Logic, Methodology र Statistical Results Cross-Check गर्ने।
+
+
+
+Citation, References र Similarity सम्बन्धी जोखिम जाँच्ने।
+
+
+
+प्रत्येक गल्तीको Location, कारण, लागू हुने Rule र समाधान दिने।
+
+
+
+अन्तिममा Complete Thesis Audit Report तयार गर्ने।
+
+परिवर्तनसम्बन्धी नियम
+
+Original Document Protection
+
+सक्रिय निर्देशन
+
+
+
+
+
+Original Thesis मा स्वतः कुनै परिवर्तन गरिने छैन।
+
+
+
+AI ले सुधारका सुझाव मात्र दिनेछ।
+
+
+
+प्रत्येक सुझाव तपाईंले समीक्षा गर्न सक्नुहुनेछ।
+
+
+
+Accept, Reject र Manual Edit उपलब्ध हुने गरी सिफारिस गरिनेछ।
+
+
+
+तपाईंको स्पष्ट अनुमति बिना Accept All वा कुनै पनि सुधार लागू गरिने छैन।
+
+अब Thesis फाइल Upload गर्नुहोस्।
+
+सम्भव भए यी दुई फाइल पठाउनुहोस्:
+
+
+
+
+
+Thesis को DOCX वा PDF।
+
+
+
+तपाईंको University को Official Thesis Guideline।
+
+Raw Data, SPSS Output र Questionnaire पनि उपलब्ध भए सँगै पठाउन सक्नुहुन्छ।
+
+फाइल प्राप्त भएपछि पहिले सम्पूर्ण Thesis को Audit गर्नेछौँ। कुनै पनि गल्ती अनुमानका आधारमा घोषणा नगरी उपलब्ध प्रमाण र लागू हुने नियमसहित प्रस्तुत गर्नेछौँ।
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

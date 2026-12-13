@@ -1,0 +1,6 @@
+{
+  "name": "Academic QA Studio",
+  "description": "AI-powered Lincoln University and APA 7th Edition thesis validation, SPSS statistical cross-verification, step-by-step Word/Google Docs/SPSS fix guides, and line-by-line voice review.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
